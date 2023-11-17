@@ -1,7 +1,7 @@
 
 
 # Codificación usando Python
-### Los motores se deben importar y declarar en primera instancia, para ello debemos saber como vamos a trabajar con estos, pudiendo usarse de manera individual o de a pares.
+ Los motores se deben importar y declarar en primera instancia, para ello debemos saber como vamos a trabajar con estos, pudiendo usarse de manera individual o de a pares.
 
 - ## Individual
 ### Importación
