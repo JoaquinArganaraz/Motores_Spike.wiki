@@ -167,14 +167,14 @@ Obtenemos la velocidad (grados/segundos) del motor
 >
 
  ## • Pareja de Motor
-### Importación
+## Importación
 Para usar una Pareja de Motor debemos agregar las siguientes lineas de codigos al principio del proyecto. Es para poder usar los puertos y las funciones de una Pareja de Motor.
 > 
 `from hub import port` 
 > 
 `import motor_pair`
 >
-### Funciones
+## Funciones
 >
 Existen muchas funciones que pueden hacer las parejas de motores de spike, siempre usando la clase `motor_pair.` para poder usarlas y si pide puertos se deben usar dos `port.A, port.D` o sus variantes B-E,C-F:
 >
