@@ -3,7 +3,7 @@
 # Codificación usando Python
 Los motores se deben importar y declarar en primera instancia, para ello debemos saber como vamos a trabajar con estos, pudiendo usarse de manera individual o de a pares.
 
-- ##  Individual
+ ## • Individual
 ### Importación
 Para usar un Motor debemos agregar la siguiente linea de codigo al principio del proyecto. Es para poder usar los puertos y las funciones del motor.
 > 
@@ -166,7 +166,7 @@ Obtenemos la velocidad (grados/segundos) del motor
 `velocity(port: int) -> int`
 >
 
-- ## Pareja de Motor
+ ## • Pareja de Motor
 ### Importación
 Para usar una Pareja de Motor debemos agregar las siguientes lineas de codigos al principio del proyecto. Es para poder usar los puertos y las funciones de una Pareja de Motor.
 > 
