@@ -69,7 +69,7 @@
 * Consumo de Corriente: 1900 mA +/- 15%
 > Todo los datos son testeados con una alimentación de 7.2V.
 
-# Entrada del Sensor
+# Sensor
 ### Sensor de Rotación:
 • Resolución: 360 tomas por revolución
 > Resolución es el numero de tomas que el sensor hace por cada revolución completa (360 grados) en el eje de salida
