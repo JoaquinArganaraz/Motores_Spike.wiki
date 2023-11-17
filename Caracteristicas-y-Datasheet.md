@@ -82,7 +82,7 @@
 >
 
 # Componentes Internos
-### Los motores cuentan con el ya mencionado sensor de rotación y una caja de engranaje. Muestro fotos desarmando el LEGO® Technic™ Small Angular Motor, los demás motores son parecidos a este, con la diferencia de que tienen otra configuración de engranajes.
+ Los motores cuentan con el ya mencionado sensor de rotación y una caja de engranaje. Muestro fotos desarmando el LEGO® Technic™ Small Angular Motor, los demás motores son parecidos a este, con la diferencia de que tienen otra configuración de engranajes.
 ![2](https://github.com/JoaquinDaniel/Motores_Spike/assets/70822757/3c893db1-f41c-4d64-908f-eada38910180)
 ![3](https://github.com/JoaquinDaniel/Motores_Spike/assets/70822757/5f1cb55d-e35f-44a7-b289-135422700d3d)
 ![4](https://github.com/JoaquinDaniel/Motores_Spike/assets/70822757/a47f8be4-8242-4c40-a9c8-2cd3f838d677)
