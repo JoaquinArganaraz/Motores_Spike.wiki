@@ -16,18 +16,18 @@
 # Salida del Motor
 
 ## • LEGO® Technic™ Small Angular Motor (45607)
- Rango de Voltaje
+###  Rango de Voltaje
 * Min: 3.3V
 * Max: 6V
- Sin Carga
+###  Sin Carga
 * Torque: 0 Ncm
 * Velocidad: 110 RPM +/- 15%
 * Consumo de Corriente: 55 mA +/- 15%
- Máxima eficiencia
+###  Máxima eficiencia
 * Torque: 1.8 Ncm
 * Velocidad: 85 RPM +/- 15%
 * Consumo de Corriente: 170 mA +/- 15%
- Obstruido
+###  Obstruido
 * Torque: 5 Ncm
 * Velocidad: 0 RPM +/- 15%
 * Consumo de Corriente: 340 mA +/- 15%
