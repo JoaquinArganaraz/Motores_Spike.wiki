@@ -13,7 +13,7 @@
 # Largo del cable
  250 mm
 
-# Salida del Motor
+# Datasheet
 
 ## • LEGO® Technic™ Small Angular Motor (45607)
 ###  Rango de Voltaje
