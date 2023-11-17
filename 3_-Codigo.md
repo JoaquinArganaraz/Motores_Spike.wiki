@@ -4,14 +4,14 @@
 Los motores se deben importar y declarar en primera instancia, para ello debemos saber como vamos a trabajar con estos, pudiendo usarse de manera individual o de a pares.
 
  ## • Individual
-### Importación
+## Importación
 Para usar un Motor debemos agregar la siguiente linea de codigo al principio del proyecto. Es para poder usar los puertos y las funciones del motor.
 > 
 `from hub import port` 
 > 
 `import motor`
 >
-### Funciones
+## Funciones
 Existen muchas funciones que pueden hacer los motores de spike, siempre usando la clase `motor.` para poder usarlas y si pide un puerto se debe usar `port.A` o sus variantes B,C,D,E,F:
 - ### Posicion Absoluta
 > 
