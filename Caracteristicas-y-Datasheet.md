@@ -1,33 +1,33 @@
 
 # CARACTERÍSTICAS
 
-### * Sensor de Velocidad (mide porcentualmente en base a su máxima velocidad diseñada)
-### * Posición relativa en grados
-### * Posición absoluta en grados (-/+ 180 grados)
-### * Agujero de salida en cruceta en un lado, disco rotativo con agujero en cruceta y interfaz de construcción en el otro lado
-### * El motor tiene una construcción geométrica Technic que permite una construcción versátil y una fácil integración
+ * Sensor de Velocidad (mide porcentualmente en base a su máxima velocidad diseñada)
+ * Posición relativa en grados
+ * Posición absoluta en grados (-/+ 180 grados)
+ * Agujero de salida en cruceta en un lado, disco rotativo con agujero en cruceta y interfaz de construcción en el otro lado
+ * El motor tiene una construcción geométrica Technic que permite una construcción versátil y una fácil integración
 
 # Tipo de Conector
-### LEGO Power Functions 2.0 (LPF2) para conectarse al LEGO Smarthub
+ LEGO Power Functions 2.0 (LPF2) para conectarse al LEGO Smarthub
 
 # Largo del cable
-### 250 mm
+ 250 mm
 
 # Salida del Motor
 
 ## • LEGO® Technic™ Small Angular Motor (45607)
-### Rango de Voltaje
+ Rango de Voltaje
 * Min: 3.3V
 * Max: 6V
-### Sin Carga
+ Sin Carga
 * Torque: 0 Ncm
 * Velocidad: 110 RPM +/- 15%
 * Consumo de Corriente: 55 mA +/- 15%
-### Máxima eficiencia
+ Máxima eficiencia
 * Torque: 1.8 Ncm
 * Velocidad: 85 RPM +/- 15%
 * Consumo de Corriente: 170 mA +/- 15%
-### Obstruido
+ Obstruido
 * Torque: 5 Ncm
 * Velocidad: 0 RPM +/- 15%
 * Consumo de Corriente: 340 mA +/- 15%
